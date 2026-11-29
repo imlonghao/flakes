@@ -471,6 +471,16 @@
         e6 = "fe80::2016";
       }
       {
+        name = "wg2054";
+        listen = 22054;
+        endpoint = "fra.dn42.16lab.tech:21888";
+        publickey = "Dc5vCnYnngCBhHUup55rTUk38ETIO7YIynzLyCddb18=";
+        asn = 4242422054;
+        local_role = "peer";
+        e6 = "fe80::2054:10";
+        mtu = 1420;
+      }
+      {
         name = "wg2080";
         asn = 4242422080;
         local_role = "peer";

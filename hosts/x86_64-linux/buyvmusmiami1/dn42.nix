@@ -105,6 +105,16 @@
         publickey = "CHXW5JLVxc7hksJ9eUFc/OCUoET3qPu1PcOCOhR2bTw=";
       }
       {
+        name = "wg2054";
+        listen = 22054;
+        endpoint = "mia.dn42.16lab.tech:21888";
+        publickey = "EXAaxkEjeq75KKbz3HaDNXc28RiTJY1s+bxV6NOEa0Y=";
+        asn = 4242422054;
+        local_role = "peer";
+        e6 = "fe80::2054:16";
+        mtu = 1420;
+      }
+      {
         name = "wg2189";
         asn = 4242422189;
         local_role = "customer";

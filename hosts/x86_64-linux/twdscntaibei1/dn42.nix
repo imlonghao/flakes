@@ -24,6 +24,16 @@
         publickey = "8auu/+HFce5JAexe1b5MDg+nh4vutQVlXd0kJySXVGc=";
       }
       {
+        name = "wg2054";
+        listen = 22054;
+        endpoint = "tpe.dn42.16lab.tech:21888";
+        publickey = "di74AZsOAovfQSrM5ZfWrxYW9EyLmN/NLosONqi6KFg=";
+        asn = 4242422054;
+        local_role = "peer";
+        e6 = "fe80::2054:12";
+        mtu = 1420;
+      }
+      {
         name = "wg2080";
         asn = 4242422080;
         local_role = "peer";
