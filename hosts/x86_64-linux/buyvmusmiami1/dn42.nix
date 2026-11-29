@@ -35,6 +35,14 @@
         e6 = "fe80::0207";
       }
       {
+        name = "wg0209";
+        listen = 20209;
+        endpoint = "us-mia1.42420209.xyz:51822";
+        publickey = "exDmmprt3/oQob38EUJZCoahqCfZukUbHVYFCAGa30M=";
+        asn = 4242420209;
+        e6 = "fe80::cafe:2";
+      }
+      {
         name = "wg0358";
         e6 = "fe80::358";
         asn = 4242420358;
