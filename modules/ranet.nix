@@ -154,12 +154,18 @@ let
     LINK=swan$(printf '%08x\n' "$PLUTO_IF_ID_OUT")
     case "$PLUTO_VERB" in
         up-client)
-            ip link add "$LINK" type xfrm if_id "$PLUTO_IF_ID_OUT"
+            if ! ip link show "$LINK" >/dev/null 2>&1; then
+                ip link add "$LINK" type xfrm if_id "$PLUTO_IF_ID_OUT"
+            fi
             ip link set "$LINK" multicast on mtu ${toString swanMtu} up
-            ip addr add "100.64.0.$id/32" dev "$LINK"
+            ip addr replace "100.64.0.$id/32" dev "$LINK"
             ;;
         down-client)
-            ip link del "$LINK"
+            IF_HEX=$(printf '0x%x' "$PLUTO_IF_ID_OUT")
+            COUNT=$(ip -o xfrm state | grep -cw "if_id $IF_HEX" || true)
+            if [ "$COUNT" -le 2 ]; then
+                ip link del "$LINK" 2>/dev/null || true
+            fi
             ;;
     esac
   '';
@@ -252,14 +258,17 @@ in
       package = pkgs.strongswan;
       strongswan.extraConfig = ''
         charon {
-          ikesa_table_size = 32
-          ikesa_table_segments = 4
+          ikesa_table_size = 64
+          ikesa_table_segments = 8
           reuse_ikesa = no
           interfaces_use = ${cfg.interface}
           port = 0
           port_nat_t = 15702
-          retransmit_timeout = 30
-          retransmit_base = 1
+          retransmit_timeout = 2.0
+          retransmit_base = 1.4
+          retransmit_tries = 3
+          delete_rekeyed = yes
+          make_before_break = no
           process_route = no
           ignore_routing_tables = main
           install_routes = no
