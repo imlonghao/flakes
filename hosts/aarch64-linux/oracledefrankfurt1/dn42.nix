@@ -272,6 +272,15 @@
         e6 = "fe80::925";
       }
       {
+        name = "wg0987";
+        asn = 4242420987;
+        local_role = "peer";
+        e6 = "fe80::987";
+        listen = 20987;
+        endpoint = "45.81.32.25:21888";
+        publickey = "jYx9qLWMX5kqsYOFM6wh7MGQ0m61nwd7pvLIBxMzz0M=";
+      }
+      {
         name = "wg1013";
         listen = 21013;
         endpoint = "fin.dn42.naomu.net:59027";
