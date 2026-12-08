@@ -161,6 +161,14 @@
         e6 = "fe80::2016";
       }
       {
+        name = "wg2054";
+        listen = 22054;
+        publickey = "7iiCEY/TfMxTp5aR1QGGxJ90ZzoxWaKap3bk0seCc0c=";
+        asn = 4242422054;
+        local_role = "peer";
+        e6 = "fe80::2054:5";
+      }
+      {
         name = "wg2189";
         asn = 4242422189;
         local_role = "customer";

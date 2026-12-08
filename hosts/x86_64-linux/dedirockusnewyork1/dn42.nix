@@ -34,6 +34,15 @@
         publickey = "TlKarWKE8r4ztXRxHSG2y0j8hjNTmFztezqtTzV/EVM=";
       }
       {
+        name = "wg2054";
+        listen = 22054;
+        endpoint = "tor.dn42.16lab.tech:21888";
+        publickey = "PzzzkaJW+7ut0SrymPSPNbCyLrZ+IRkjctM/h5duqWE=";
+        asn = 4242422054;
+        local_role = "peer";
+        e6 = "fe80::2054:24";
+      }
+      {
         name = "wg3432";
         asn = 4242423432;
         local_role = "peer";
