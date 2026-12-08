@@ -186,6 +186,15 @@
         publickey = "vzCKl611U0MVeaIcNyb8gJgWk1p6HY6oHr1oE846Py8=";
       }
       {
+        name = "wg2016";
+        listen = 22016;
+        endpoint = "tyo1.dn42.sidereal.ca:21888";
+        publickey = "OzWZIMjfoeGAfu8FHRkrMQ4jAfZpHmzOOc++4OP/WyE=";
+        asn = 4242422016;
+        local_role = "peer";
+        e6 = "fe80::2016";
+      }
+      {
         name = "wg2024";
         asn = 4242422024;
         local_role = "peer";

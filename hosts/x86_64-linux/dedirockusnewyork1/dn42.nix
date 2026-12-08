@@ -34,6 +34,15 @@
         publickey = "TlKarWKE8r4ztXRxHSG2y0j8hjNTmFztezqtTzV/EVM=";
       }
       {
+        name = "wg2016";
+        listen = 22016;
+        endpoint = "tor1.dn42.sidereal.ca:21888";
+        publickey = "5gReh4Xjyp2spGGabBQVUBVS/IGSrIHPMNaMG5AK2Q0=";
+        asn = 4242422016;
+        local_role = "peer";
+        e6 = "fe80::2016";
+      }
+      {
         name = "wg2054";
         listen = 22054;
         endpoint = "tor.dn42.16lab.tech:21888";
