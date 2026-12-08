@@ -25,6 +25,15 @@
         publickey = "CQof/aNHN7T+mWZKjj1GJh9M2xb0nAQb7MoiTivbqD8=";
       }
       {
+        name = "wg1812";
+        asn = 4242421812;
+        local_role = "peer";
+        e6 = "fe80::1812";
+        listen = 21812;
+        endpoint = "dn42.toztech.com:21888";
+        publickey = "TlKarWKE8r4ztXRxHSG2y0j8hjNTmFztezqtTzV/EVM=";
+      }
+      {
         name = "wg3432";
         asn = 4242423432;
         local_role = "peer";
