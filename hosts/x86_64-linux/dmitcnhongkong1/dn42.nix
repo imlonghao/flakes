@@ -53,7 +53,7 @@
         name = "wg0129";
         listen = 20129;
         publickey = "m724+HXrsdr3t357/+hHc5dyG9FhedlOO+xBziLs4Gg=";
-        presharedkey = "GEFvVAKtohqma+By7CD69gPGxgRpyM1Q1ShPbCa2cBU=";
+        presharedkey = true;
         asn = 4242420129;
         local_role = "peer";
         e6 = "fe80::129:12";
@@ -84,7 +84,7 @@
         listen = 20298;
         endpoint = "node2.ox5.cc:21888";
         publickey = "dvw9vCSfpR7f93oBpaQyCyGaoo17RRm7InZbt0n1QnI=";
-        presharedkey = "UcBb8jR3ERn09ncQLPp3ncfhUk/fV1+J5pjgdiisnww=";
+        presharedkey = true;
       }
       {
         name = "wg0454";
@@ -153,7 +153,7 @@
         listen = 20998;
         endpoint = "hk1.dn42.moenet.work:31888";
         publickey = "VybhOlwo8lIETTv0GZKvYO1T113x1OUseJOhIz5sqDA=";
-        presharedkey = "XmHuryEwA7mijZnKxCK4QKgPuWC+y+4326i0lWYlgfQ=";
+        presharedkey = true;
         asn = 4242420998;
         e6 = "fe80::998:101:3:1";
       }

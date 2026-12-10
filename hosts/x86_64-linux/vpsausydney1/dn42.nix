@@ -17,7 +17,7 @@
         name = "wg0129";
         listen = 20129;
         publickey = "m724+7BIpY7B218iabYWzx5PGiCf3qH1QmIPiwFOXQA=";
-        presharedkey = "y3VUdnyi/oophl1605ROWxQMmCfFH/q7OdWGC90h3Yw=";
+        presharedkey = true;
         asn = 4242420129;
         local_role = "peer";
         e6 = "fe80::129:17";
@@ -107,7 +107,7 @@
         listen = 21855;
         endpoint = "[2402:1f00:8100:400::2274]:41105";
         publickey = "zVWKR85D+zFtSsQVFDKL2rz3tUvxlKHB5HTXaYSfXwI=";
-        presharedkey = "04WpcjW20Z9SHwC6JhxjwGQ6D4337NDNETnKYQbtJ2g=";
+        presharedkey = true;
         asn = 4242421855;
         e6 = "fe80::1855";
       }
@@ -134,7 +134,7 @@
         listen = 23290;
         endpoint = "119.224.65.18:21888";
         publickey = "P2Kjb9ddKc04VZszk3Y/TCRTHtwiyYVOAxAX7CH7eTs=";
-        presharedkey = "qiS3TbealSY3WhRZmF90XFRJqtYhF17kN+7Sa3qRQUM=";
+        presharedkey = true;
         asn = 4242423290;
         e6 = "fe80::3290";
       }

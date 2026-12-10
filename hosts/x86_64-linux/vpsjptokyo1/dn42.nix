@@ -27,7 +27,7 @@
         name = "wg0129";
         listen = 20129;
         publickey = "m724+4PZXSXT0ore24ROXYy7s9pKrTnKU7Whqzw3HjA=";
-        presharedkey = "xzMrdNu/M1P8BfgwfKsnI2/9l8iV0OKEJgIGc+uoYw0=";
+        presharedkey = true;
         asn = 4242420129;
         local_role = "peer";
         e6 = "fe80::129:13";
@@ -100,7 +100,7 @@
         listen = 20998;
         endpoint = "jp1.dn42.moenet.work:31888";
         publickey = "OkZGn8FGwUNuC9pt3kYIFeDNIx/wsGGEWikfOsBDFl8=";
-        presharedkey = "ObCCkhk8QbD3SKpqM55sJw2fq9AiBqqrN8pAZRzM6dk=";
+        presharedkey = true;
         asn = 4242420998;
         e6 = "fe80::998:101:1:1";
       }
@@ -257,7 +257,7 @@
         listen = 22426;
         endpoint = "6.jp.sisy.cc:21888";
         publickey = "Lxky3cJSIBcAbovBWcLg82XldTbzaDoNJwQyf4cpFA8=";
-        presharedkey = "RaWkKmtltUxP07VHo2q/u2YHIdhQTosKdG96sOrNsFI=";
+        presharedkey = true;
       }
       {
         name = "wg2670";

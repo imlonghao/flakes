@@ -2,6 +2,7 @@
   config,
   pkgs,
   lib,
+  self,
   ...
 }:
 with lib;
@@ -43,9 +44,9 @@ in
             description = "publickey";
           };
           options.presharedkey = mkOption {
-            type = types.nullOr types.str;
-            description = "presharedkey";
-            default = null;
+            type = types.bool;
+            description = "whether to use presharedkey from sops secret dn42_psk/<name>";
+            default = false;
           };
           options.asn = mkOption {
             type = types.int;
@@ -91,6 +92,14 @@ in
     boot.kernel.sysctl = listToAttrs (
       map (x: nameValuePair "net.ipv4.conf.${x.name}.rp_filter" 0) cfg.peers
     );
+    sops.secrets = listToAttrs (
+      map (
+        x:
+        nameValuePair "dn42_psk/${x.name}" {
+          sopsFile = "${self}/hosts/${config.nixpkgs.system}/${config.networking.hostName}/secrets.yml";
+        }
+      ) (filter (x: x.presharedkey) cfg.peers)
+    );
     environment.systemPackages = [ pkgs.dn42debug ];
     networking.wireguard.interfaces = listToAttrs (
       map (
@@ -109,7 +118,7 @@ in
             {
               endpoint = x.endpoint;
               publicKey = x.publickey;
-              presharedKey = x.presharedkey;
+              presharedKeyFile = if x.presharedkey then config.sops.secrets."dn42_psk/${x.name}".path else null;
               allowedIPs = [
                 "10.0.0.0/8"
                 "172.20.0.0/14"

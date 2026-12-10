@@ -49,7 +49,7 @@
         listen = 20020;
         endpoint = "dn42.iputils.de:21888";
         publickey = "MJd3RQEM6+uFx1376rpIC99XWanD9e3iE3aFS2wa9TI=";
-        presharedkey = "Af7vnJ7uqhRmw7gDo7WMrOAVceFh1qeWKfwXfxtdagg=";
+        presharedkey = true;
         asn = 4242420020;
         local_role = "peer";
         e6 = "fe80::d311";
@@ -530,7 +530,7 @@
         listen = 22308;
         endpoint = "de-fra1.dn42.mirsal.fr:21888";
         publickey = "iXu4yUw4w8/+hEHsOoQg26lByH8FAStv2pUnA0IeeXw=";
-        presharedkey = "SFSwgV64PmlmCmzOgXnPBKbh9ltQJYPOPdQUEL3UIRw=";
+        presharedkey = true;
         asn = 4242422308;
         local_role = "peer";
         e6 = "fe80::2308";
@@ -631,7 +631,7 @@
         listen = 23024;
         endpoint = "fs.dn42.weil-isso.de:21888";
         publickey = "qsJd1MjpBcOChrESLGfDapYuJH5Ko77qamZ7ZggNIG0=";
-        presharedkey = "sFKt9llLXzP4gJaHwd2gsE5uGrYbT8cfLHrRWJ6VXAI=";
+        presharedkey = true;
         asn = 4242423024;
         e6 = "fe80::3024";
       }
@@ -671,7 +671,7 @@
         l4 = "172.22.68.0";
         e4 = "172.23.118.97";
         e6 = "fd21:5c0c:9b7e:4:3177::2";
-        presharedkey = "uoYHaMxujgsFhdXkzlgf1AVAXYCw7v4h4q+IrZmqxkU=";
+        presharedkey = true;
         ipv6 = "fd21:5c0c:9b7e:4:3177::1/80";
       }
       {

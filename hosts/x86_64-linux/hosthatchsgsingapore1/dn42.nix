@@ -26,7 +26,7 @@
         name = "wg0129";
         listen = 20129;
         publickey = "m724+4sLngpVK/fX1XGmtDdQALK8vMuubGPi5WcHdz8=";
-        presharedkey = "LAcJCMJT6HOhxwrq0XWay+1MV10Fjd4HsRY0tcp3mG4=";
+        presharedkey = true;
         asn = 4242420129;
         local_role = "peer";
         e6 = "fe80::129:11";

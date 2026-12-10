@@ -39,7 +39,7 @@
         name = "wg0129";
         listen = 20129;
         publickey = "m724+8MwqKOVpiACacZRuTGxpn2El3T6DAK3eqUGVF8=";
-        presharedkey = "/R4CtMJmMWAFI66ZnFNywzwwOXGrzpTEHPFXm51E+Bo=";
+        presharedkey = true;
         asn = 4242420129;
         local_role = "peer";
         e6 = "fe80::129:23";
@@ -67,7 +67,7 @@
         listen = 31888;
         endpoint = "fantasea.origincode.me:31888";
         publickey = "1Q2u5SDcXtePzQ0e68aGe6i8uqCUlXcth2n2VdkoY2g=";
-        presharedkey = "5rF28u9trYAYUu2QjcrY5l+pANlXjWGvtX9e1yU+2sE=";
+        presharedkey = true;
         asn = 4242420214;
         local_role = "peer";
         e6 = "fe80::214";
@@ -121,7 +121,7 @@
         listen = 20998;
         endpoint = "us2.dn42.moenet.work:31888";
         publickey = "/6gWzUgBEh8yPp6zdRfgJI9q3xSq7j+pv1hyW6NzsH8=";
-        presharedkey = "htr1Uh+8daC+QeBj1fnT7lM5YANC8yjVIS096X796Wk=";
+        presharedkey = true;
         asn = 4242420998;
         e6 = "fe80::998:203:22:1";
       }
