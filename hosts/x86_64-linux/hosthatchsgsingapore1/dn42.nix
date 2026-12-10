@@ -14,6 +14,16 @@
         e6 = "fe80::aa:1111:11";
       }
       {
+        name = "wg0078";
+        listen = 20078;
+        endpoint = "sg01.tes286.top:21888";
+        publickey = "j8d5IaQ8r56yk6+6dQjDHuJnTIvTvnI8bQdw/DuW8zg=";
+        presharedkey = true;
+        asn = 4242420078;
+        local_role = "peer";
+        e6 = "fe80::78";
+      }
+      {
         name = "wg0202";
         e6 = "fe80::202:9";
         asn = 4242420202;
