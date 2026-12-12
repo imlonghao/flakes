@@ -195,6 +195,15 @@
         e6 = "fe80::2016";
       }
       {
+        name = "wg2020";
+        asn = 4242422020;
+        local_role = "peer";
+        e6 = "fe80::2020:3";
+        listen = 22020;
+        endpoint = "osa-1.dn42.redbean0721.com:21888";
+        publickey = "DAdI2YISMQj14W9Ja/hVjEEw3UwupTQ2cjScyYtuYCE=";
+      }
+      {
         name = "wg2024";
         asn = 4242422024;
         local_role = "peer";
