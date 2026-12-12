@@ -215,6 +215,15 @@
         e6 = "fe80::2717";
       }
       {
+        name = "wg3283";
+        listen = 23283;
+        endpoint = "sg01.dn42.pleb.ch:21888";
+        publickey = "P238UQUQugZM07Mwwe1Eknu3aY+8jMrkmURaMoGFxWo=";
+        asn = 4242423283;
+        local_role = "peer";
+        e6 = "fe80::3283:1888";
+      }
+      {
         name = "wg3374";
         asn = 4242423374;
         local_role = "customer";

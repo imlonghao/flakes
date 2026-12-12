@@ -675,6 +675,15 @@
         ipv6 = "fd21:5c0c:9b7e:4:3177::1/80";
       }
       {
+        name = "wg3283";
+        listen = 23283;
+        endpoint = "de01.dn42.pleb.ch:21888";
+        publickey = "jhCEGpplj8YAg1aUPMY/4JdMtwK/MTYMclaOIUI7AnE=";
+        asn = 4242423283;
+        local_role = "peer";
+        e6 = "fe80::3283:1888";
+      }
+      {
         name = "wg3377";
         asn = 4242423377;
         local_role = "customer";
