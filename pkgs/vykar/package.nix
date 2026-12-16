@@ -1,36 +1,32 @@
 {
   lib,
-  rustPlatform,
+  rustPackages_1_100,
   fetchFromGitHub,
   pkg-config,
-  openssl,
-  stdenv,
-  darwin,
+  aws-lc,
+  zstd,
 }:
 
-rustPlatform.buildRustPackage rec {
+rustPackages_1_100.rustPlatform.buildRustPackage rec {
   pname = "vykar";
-  version = "0.11.8";
+  version = "0.30.0";
 
   src = fetchFromGitHub {
     owner = "borgbase";
     repo = "vykar";
-    rev = "v${version}";
-    hash = "sha256-iEG//jX7CEgPlW5cnCRq8n60V3ASjr/WkGTOXfRK010=";
+    tag = "v${version}";
+    hash = "sha256-rIh+GMh38gmYb0RMBzR9yS/TyYhUdIbtn8CG4a9Nb6M=";
   };
 
-  cargoHash = "sha256-Z6iqVyMdu7SvY+xm104DGFXWZ6R1inSQGR4i2X8pyyU=";
+  cargoHash = "sha256-Fe4DaNOndSW+V79mmp/zf4xNbfg5ejSs09wINulKlfs=";
 
   nativeBuildInputs = [
     pkg-config
   ];
 
   buildInputs = [
-    openssl
-  ]
-  ++ lib.optionals stdenv.hostPlatform.isDarwin [
-    darwin.apple_sdk.frameworks.Security
-    darwin.apple_sdk.frameworks.SystemConfiguration
+    aws-lc
+    zstd
   ];
 
   # Build only CLI and server, exclude GUI
@@ -44,11 +40,11 @@ rustPlatform.buildRustPackage rec {
   # Disable tests as they may require network or specific setup
   doCheck = false;
 
-  meta = with lib; {
+  meta = {
     description = "A fast, encrypted, deduplicated backup tool written in Rust";
     homepage = "https://github.com/borgbase/vykar";
-    license = licenses.agpl3Only;
-    maintainers = with maintainers; [ ];
+    changelog = "https://github.com/borgbase/vykar/releases/tag/v${version}";
+    license = lib.licenses.gpl3Only;
     mainProgram = "vykar";
   };
 }
