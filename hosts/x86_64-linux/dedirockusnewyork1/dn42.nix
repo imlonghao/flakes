@@ -15,6 +15,15 @@
         e6 = "fe80::0207";
       }
       {
+        name = "wg0389";
+        listen = 20389;
+        endpoint = "dn42.fiberoptic.ninja:51825";
+        publickey = "ZacdnI4XHUC+7CCvV1qFnZagbZt8e1ZntILfPMVmjgU=";
+        asn = 4242420389;
+        local_role = "peer";
+        e6 = "fe80::389";
+      }
+      {
         name = "wg1144";
         asn = 4242421144;
         local_role = "peer";
