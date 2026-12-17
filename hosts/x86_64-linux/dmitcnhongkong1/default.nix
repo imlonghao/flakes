@@ -12,6 +12,7 @@
     "${self}/profiles/exporter/node.nix"
     "${self}/profiles/exporter/bird.nix"
     "${self}/profiles/peerfinder-agent"
+    "${self}/profiles/qemuGuest"
     # Containers
     "${self}/containers/snell.nix"
   ];
