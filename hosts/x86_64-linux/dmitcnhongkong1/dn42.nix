@@ -32,6 +32,14 @@
         e6 = "fe80::28";
       }
       {
+        name = "wg0055";
+        listen = 20055;
+        endpoint = "global1.hk.dir.nanamimgr.work:21888";
+        publickey = "6TNtJrfKkc4EMjX9sy7RrLtItUTNTPlvgrfJvuqsLAs=";
+        asn = 4242420055;
+        e6 = "fe80::55";
+      }
+      {
         name = "wg0078";
         asn = 4242420078;
         local_role = "peer";

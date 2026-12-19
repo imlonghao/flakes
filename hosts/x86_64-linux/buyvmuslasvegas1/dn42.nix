@@ -26,6 +26,14 @@
         e6 = "fe80::28";
       }
       {
+        name = "wg0055";
+        listen = 20055;
+        endpoint = "lax1.us.dir.nanamimgr.work:21888";
+        publickey = "n4KnjWKYfaCCW5WxnnWMg40j63JT14ByNx9Q8k92pyY=";
+        asn = 4242420055;
+        e6 = "fe80::55";
+      }
+      {
         name = "wg0078";
         listen = 20078;
         endpoint = "us02.tes286.top:21888";
