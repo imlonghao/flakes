@@ -6,16 +6,16 @@
 
 rustPlatform.buildRustPackage rec {
   pname = "monitor-agent";
-  version = "1.3.0";
+  version = "1.3.1";
 
   src = fetchFromGitHub {
     owner = "monitor-probe";
     repo = "agent";
     tag = "v${version}";
-    hash = "sha256-M6WmlYcyts3DgD+dGSUYDKJNIp9sgC8InrkbfnX8KY4=";
+    hash = "sha256-e26383aTu9eFn3R9YV9iFkjMsevL59h+sX+e9qNKBCA=";
   };
 
-  cargoHash = "sha256-EFb9EY7qzufjeaCsdtyw1KJ3ya4QclV8JD7dcllsU9A=";
+  cargoHash = "sha256-EuB1wX/rplTN3GOqOg8LCPtnSLjKRF4Cti+q4fochwA=";
 
   # These tests require a real host's network interfaces, filesystem metrics,
   # and virtualization environment, plus external tools such as systemd-detect-virt.
