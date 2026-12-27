@@ -757,6 +757,15 @@
         publickey = "wFmaGUJlOfY2pzd0/jYELDhKeuDyAnM+yKOkVjKbJns=";
       }
       {
+        name = "wg3818";
+        listen = 23818;
+        endpoint = "nl-hou01.dn42.oscarr.nl:21888";
+        publickey = "oscrxfobHgtewi+xMJQPNNSEpbBi4XilU7upqJ6Xi2w=";
+        asn = 4242423818;
+        local_role = "peer";
+        e6 = "fe80::3818";
+      }
+      {
         name = "wg3868";
         listen = 23868;
         endpoint = "de-nbg.dn42.cio.bz:21888";
