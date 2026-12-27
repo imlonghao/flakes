@@ -110,6 +110,16 @@
         e6 = "fe80::129:2";
       }
       {
+        name = "wg0136";
+        listen = 20136;
+        endpoint = "fra.dn42.qkg.ca:41888";
+        publickey = "yA0Mqeo69hgN71dOwzilcaII3nD8AwVdmkmx+ejCklk=";
+        presharedkey = true;
+        asn = 4242420136;
+        local_role = "peer";
+        e6 = "fe80::136";
+      }
+      {
         name = "wg0197";
         listen = 20197;
         endpoint = "himalia.dn42.n0emis.eu:21888";

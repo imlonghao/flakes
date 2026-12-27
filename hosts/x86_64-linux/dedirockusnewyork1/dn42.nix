@@ -6,6 +6,16 @@
     enable = true;
     peers = [
       {
+        name = "wg0136";
+        listen = 20136;
+        endpoint = "vint.dn42.qkg.ca:41888";
+        publickey = "INdA+0/HFJ3qMhOkYEMmUSmBQkOPqF7rIt9HC/NnEyA=";
+        presharedkey = true;
+        asn = 4242420136;
+        local_role = "peer";
+        e6 = "fe80::136";
+      }
+      {
         name = "wg0207";
         listen = 20207;
         endpoint = "router.ewr1.routedbits.com:51888";
