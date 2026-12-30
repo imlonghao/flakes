@@ -146,12 +146,6 @@
             directory = ./pkgs;
           })
           // {
-            # https://github.com/podman-container-tools/podman/issues/29805
-            podman =
-              (inputs.multiverse.lib.mkMultiverse {
-                config.allowUnfree = true;
-                system = prev.stdenv.hostPlatform.system;
-              }).versions.podman."5.8.4";
             # https://github.com/pyinfra-dev/pyinfra/pull/2266
             pyinfra = prev.pyinfra.overridePythonAttrs (old: {
               pythonRelaxDeps = (old.pythonRelaxDeps or [ ]) ++ [ "python-dateutil" ];
