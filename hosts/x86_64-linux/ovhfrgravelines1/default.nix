@@ -74,7 +74,6 @@ in
   environment.systemPackages = with pkgs; [
     # keep-sorted start
     (python3.withPackages (ps: with ps; [ requests ]))
-    aerc
     ansible
     atuin
     bgpq4
@@ -163,7 +162,6 @@ in
   programs.fish.shellAliases = {
     nttcom = "whois -h rr.ntt.net";
     radb = "whois -h whois.radb.net";
-    aercc = "EDITOR=vim aerc";
   };
 
   # Docker

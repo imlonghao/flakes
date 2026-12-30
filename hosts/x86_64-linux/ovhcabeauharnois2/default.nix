@@ -67,7 +67,6 @@ in
   environment.systemPackages = with pkgs; [
     # keep-sorted start
     (python3.withPackages (ps: with ps; [ requests ]))
-    aerc
     atuin
     bitwarden-cli
     black
@@ -121,7 +120,6 @@ in
   programs.fish.shellAliases = {
     nttcom = "whois -h rr.ntt.net";
     radb = "whois -h whois.radb.net";
-    aercc = "EDITOR=vim aerc";
     pi = ''
       ${pkgs.bubblewrap}/bin/bwrap \
         --ro-bind /bin /bin \
