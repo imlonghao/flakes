@@ -256,6 +256,15 @@
         publickey = "NJbQQVPkfMf1B501Mu1y5lj5RusoQIboeeOCNNSFF2k=";
       }
       {
+        name = "wg0828";
+        listen = 20828;
+        endpoint = "v6.it1.dn42.crlnet072.it:50829";
+        publickey = "hRV0+NNcV/VidXj+ebpD7BZrG4CGbsTqFzGyWBhRaA4=";
+        asn = 4242420828;
+        local_role = "peer";
+        e6 = "fe80::8515:74f8:d35c:57f5";
+      }
+      {
         name = "wg0842";
         asn = 4242420842;
         local_role = "peer";
