@@ -103,7 +103,6 @@ in
     kubernetes-helm
     lego
     llm-agents.pi
-    mediainfo
     metasploit
     moreutils
     mosh
